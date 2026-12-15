@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Event Manager</string>
+    <string name="title_events">My Events</string>
+    <string name="subtitle_events">Track and manage upcoming events</string>
+    <string name="title_add_event">Add New Event</string>
+    <string name="title_edit_event">Edit Event</string>
+    <string name="empty_events_msg">No events found. Tap + to add one!</string>
+    <string name="title_add_session">Add New Session</string>
+    <string name="title_edit_session">Edit Session</string>
+
+    <string name="label_event_name">Event Name</string>
+    <string name="label_event_date">Event Date</string>
+    <string name="label_event_location">Location</string>
+    <string name="label_event_organizer">Organiser</string>
+    <string name="label_event_type">Event Type</string>
+    <string name="label_event_status">Event Status</string>
+    <string name="label_event_description">Event Description (Optional)</string>
+    <string name="label_event_email">Contact Email (Optional)</string>
+    <string name="label_event_phone">Contact Phone (Optional)</string>
+    <string name="label_session_name">Session Name</string>
+    <string name="label_session_time">Time (e.g. 10:00 AM - 11:30 AM)</string>
+    <string name="label_session_speaker">Speaker (Optional)</string>
+    <string name="label_session_room">Room (Optional)</string>
+    <string name="label_session_type">Session Type</string>
+    <string name="label_session_description">Description (Optional)</string>
+
+    <string name="btn_save_event">Save Event</string>
+    <string name="btn_update_event">Update Event</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_confirm">Confirm &amp; Save</string>
+    <string name="btn_edit">Review &amp; Edit</string>
+    <string name="btn_save_session">Save Session</string>
+    <string name="btn_update_session">Update Session</string>
+    <string name="msg_session_added">Session added successfully!</string>
+    <string name="msg_session_updated">Session updated successfully!</string>
+
+    <string name="dialog_confirm_title">Review Event Details</string>
+    <string name="dialog_delete_title">Delete Event</string>
+    <string name="dialog_delete_msg">Are you sure you want to delete this event?</string>
+
+    <string name="err_required_field">This field is required</string>
+    <string name="err_select_date">Please select a valid date (dd/MM/yyyy)</string>
+    <string name="err_select_type">Please select an event type</string>
+    <string name="err_select_status">Please select an event status</string>
+    <string name="err_invalid_email">Please enter a valid email address</string>
+    <string name="err_invalid_phone">Please enter a valid phone number</string>
+    <string name="err_duplicate_event">An event with this name and date already exists</string>
+    <string name="err_select_session_type">Please select a session type</string>
+
+    <string name="msg_event_added">Event added successfully!</string>
+    <string name="msg_event_updated">Event updated successfully!</string>
+    <string name="msg_event_deleted">Event deleted successfully</string>
+</resources>
